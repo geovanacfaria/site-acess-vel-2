@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Site Acessível</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barra de Acessibilidade no topo -->
+  <div id="accessibility-tools" role="complementary" aria-labelledby="accessibility-tools-title">
+    <h2 id="accessibility-tools-title" class="sr-only">Ferramentas de Acessibilidade</h2>
+    <button id="increase-font" aria-label="Aumentar fonte">Aumentar Fonte</button>
+    <button id="decrease-font" aria-label="Diminuir fonte">Diminuir Fonte</button>
+    <button id="toggle-contrast" aria-label="Ativar/Desativar contraste alto">Contraste Alto</button>
+    <button id="toggle-reader" aria-label="Ativar/Desativar leitor de texto">Leitor de Texto</button>
+  </div>
+
+  <header>
+    <div class="container">
+      <h1>Bem-vindo ao Site Acessível</h1>
+      <p>Este site foi projetado com recursos de acessibilidade, incluindo ajuste de fonte, contraste alto e leitor de texto.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>O que é Acessibilidade Digital?</h2>
+      <p>
+        A acessibilidade digital é a prática de criar conteúdos e aplicações digitais que possam ser utilizados por todas as pessoas, incluindo aquelas com deficiências.
+        Neste site, implementamos recursos como aumento de fonte, contraste alto e leitor de texto para tornar a navegação mais fácil para todos os usuários.
+      </p>
+    </section>
+
+    <section>
+      <h2>Recursos de Acessibilidade</h2>
+      <ul>
+        <li><strong>Ajuste de Fonte:</strong> Aumente ou diminua o tamanho da fonte para facilitar a leitura.</li>
+        <li><strong>Contraste Alto:</strong> Mude as cores para melhorar a visibilidade.</li>
+        <li><strong>Leitor de Texto:</strong> Ouça o conteúdo do site sendo lido em voz alta.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Conteúdo do Site</h2>
+      <p>Você pode explorar o conteúdo do site com recursos de acessibilidade ativados para uma navegação mais fácil.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Seu Nome - Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
